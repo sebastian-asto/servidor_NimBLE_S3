@@ -12,7 +12,6 @@ static const char *TAG = "MAIN_APP";
 
 void nvs_init(void);
 
-
 void app_main(void)
 {
 
@@ -25,11 +24,10 @@ void app_main(void)
 
     // Bucle principal (puedes crear tareas adicionales si es necesario)
     while (1) {
+        
         vTaskDelay(pdMS_TO_TICKS(1000));
     }
 }
-
-
 
 void nvs_init(void)
 {
